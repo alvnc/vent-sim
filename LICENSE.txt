@@ -1,0 +1,37 @@
+RT Training Simulator — License
+
+Copyright (c) 2026 alvnc. All rights reserved.
+Last updated: 9 December 2026.
+
+1. Permission to use. You may use the hosted simulator, free of charge, for personal, non-commercial
+   education and study, including in classrooms, labs and study groups.
+
+2. Restrictions. Without prior written permission from the copyright holder you may not:
+   (a) copy, modify, translate or create derivative works of the simulator's code, artwork, sounds,
+       layouts or other content;
+   (b) redistribute, rehost, mirror, sell, rent, license or sublicense the simulator or any part of it;
+   (c) use the simulator, or any part of it, in a commercial product or paid service;
+   (d) remove or alter this license, the disclaimers, or any copyright, trademark or attribution notice.
+
+3. Third-party components. Parts of the simulator are third-party software licensed under their own
+   terms (MIT, SIL Open Font License 1.1). Those terms apply to those parts and are listed in
+   THIRD_PARTY_NOTICES.txt. Nothing in this license limits your rights under those licenses.
+
+4. Not a medical device. The simulator is for education only. It is not a medical device, has not been
+   reviewed or approved by Health Canada, the U.S. FDA or any other regulator, and must never be used for
+   patient care, diagnosis, treatment or clinical decisions.
+
+5. No warranty. THE SIMULATOR IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF ACCURACY, MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+6. Limitation of liability. TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE COPYRIGHT
+   HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SIMULATOR OR ITS USE.
+
+7. Termination. This permission ends automatically if you break these terms.
+
+8. Governing law. These terms are governed by the laws of the Province of Alberta and the federal laws of
+   Canada that apply there.
+
+The full Terms of Use, Privacy notice and Trademark notice are in legal.html.

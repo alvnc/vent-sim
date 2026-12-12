@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="RT Training Simulator">
+  <rect width="512" height="512" fill="#161f41" />
+  <rect x="44" y="44" width="424" height="424" rx="44" fill="#0a0e1a" stroke="#2b4685" stroke-width="6" />
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path
+      d="M84 300 H116 L142 166 L214 174 L232 288 L264 306 H300 L316 306 L342 166 L414 174 L436 284"
+      stroke="#ebe7c2"
+      stroke-width="16"
+    />
+    <path
+      d="M84 396 H110 L134 366 L178 366 L200 406 L248 412 L274 384 H318 L340 366 L384 366 L406 400 H436"
+      stroke="#46c8fa"
+      stroke-width="8"
+      opacity="0.85"
+    />
+  </g>
+</svg>

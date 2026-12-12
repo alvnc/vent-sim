@@ -1,0 +1,33 @@
+/* Site chrome shared by the start page, the legal page and the top bar above each ventilator.
+   Not used inside the ventilator screens, which copy real hardware (ADR-004). */
+@font-face { font-family: 'Barlow'; font-weight: 400; font-style: normal; font-display: swap; src: url('fonts/barlow-400.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow'; font-weight: 600; font-style: normal; font-display: swap; src: url('fonts/barlow-600.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow Semi Condensed'; font-weight: 700; font-style: normal; font-display: swap; src: url('fonts/barlow-semi-condensed-700.woff2') format('woff2'); }
+
+:root {
+  /* Dim, low-glare surfaces, like a monitor in a dark lab or a night shift. */
+  --bg: #0c1124;
+  --panel: #141b35;
+  --panel-2: #1a2244;
+  --line: #29345f;
+  --text: #edf0fa;
+  --muted: #a6b0d2;
+  --accent: #86a8ff;
+  --warn-bg: #2a2412;
+  --warn-line: #6b5520;
+  --warn-text: #ffe3a3;
+  --font-body: 'Barlow', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Barlow Semi Condensed', 'Barlow', 'Segoe UI', system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+::selection { background: #35508f; color: #fff; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+html { scrollbar-color: var(--line) var(--bg); }
+a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+p, li { text-wrap: pretty; }
+h1, h2, h3 { text-wrap: balance; }
+
+/* "For education only" notice: a fully bordered tinted box. */
+.notice { background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 10px; padding: 12px 14px; color: var(--warn-text); }
+.notice strong { color: #fff3d1; }
